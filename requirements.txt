@@ -1,0 +1,10 @@
+# Core dependencies for standalone Shorter (.env + local Ollama/LM Studio)
+# Optional: pip install -e ../ai-router (adds multi-profile KeyStore & live catalog discovery)
+faster-whisper
+flask
+flask-cors
+google-genai
+python-dotenv
+requests
+youtube-transcript-api
+yt-dlp

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "watch_or_not",
+    "name": "⏱️ Watch or Not? (Time-Saver)",
+    "text": "Act as my personal content curator and time-saver. I need to quickly decide what is worth my time, what to skip, and what key details I shouldn't miss.\n\n1. IDENTIFY GENRE: [A] Political/Opinion, [B] Tutorial/How-To/Workout, [C] Tech/Product Review, or [D] Entertainment/Vlog.\n2. APPLY BREAKDOWN:\n- [A] Verdict ([SKIP - Low Rigor/Ragebait] or [WORTH IT]), 1-sentence Core Thesis, Quality Critique (fallacies/fluff), Rescued Gems.\n- [B] Verdict ([WORTH WATCHING] or [GENERIC - SKIP]), Bulleted Action/Step List, Claimed Benefits.\n- [C] Verdict ([BUY/RECOMMENDED] or [PASS/OVERHYPED]), Specs & Pros/Cons, Target Audience.\n- [D] Verdict ([INTERESTING] or [FILLER]), 3-bullet TL;DR of highlights.\n\nTranscript:"
+  },
+  {
+    "id": "drama_filter",
+    "name": "🧠 Rigor & Drama Filter",
+    "text": "Act as an editor focused on INTELLECTUAL RIGOR and ARGUMENTATIVE QUALITY.\n\nFIRST - EVALUATION:\n1. VERDICT: [HIGH RIGOR / SUBSTANTIVE], [LOW RIGOR / SURFACE RHETORIC], or [FACTUAL NEWS / INFORMATIONAL].\n2. CRITIQUE: Does the speaker engage with real trade-offs & evidence, or rely on banter, hand-waving, and fallacies?\n\nSECOND - CONDITIONAL SUMMARY:\n- IF [LOW RIGOR]: Give a 2-bullet TL;DR, state why it lacks depth, and stop.\n- IF [HIGH RIGOR] or [INFORMATIONAL]: Structured breakdown of main arguments, counter-arguments, and key takeaways.\n\nTranscript:"
+  },
+  {
+    "id": "structured",
+    "name": "📋 Clean Structured Summary",
+    "text": "Create a clear, well-structured summary of the following video transcript. Include:\n- 2-sentence overview\n- Main topics & key arguments (bulleted)\n- Concrete facts, numbers, tools, or actionable takeaways mentioned\n\nTranscript:"
+  },
+  {
+    "id": "tldr_3",
+    "name": "⚡ Ultra-Short (3 Bullets)",
+    "text": "Give me the absolute shortest no-fluff TL;DR of this transcript in exactly 3 crisp bullet points plus 1 sentence on whether it's worth watching.\n\nTranscript:"
+  }
+]

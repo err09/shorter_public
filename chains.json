@@ -1,0 +1,89 @@
+{
+  "chains": {
+    "auto": {
+      "name": "Auto (Balanced)",
+      "description": "Tries configured free online providers, then AI Host / LAN AI (Ollama / LM Studio).",
+      "capability": "text",
+      "requires_paid": false,
+      "steps": [
+        "gemini:*",
+        "cerebras:*",
+        "groq:*",
+        "openrouter:*",
+        "nvidia:*",
+        "cohere:*",
+        "cloudflare:*",
+        "ovh:*",
+        "ai_host:*"
+      ]
+    },
+    "fast_reliable": {
+      "name": "Fast & Reliable",
+      "description": "Instant reliable summaries prioritizing Cerebras, Groq, Gemini Flash-Lite, OpenRouter Free, OVH, then AI Host / LAN AI.",
+      "capability": "text",
+      "requires_paid": false,
+      "steps": [
+        "cerebras:llama-3.3-70b",
+        "groq:openai/gpt-oss-120b",
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3.1-flash-lite",
+        "openrouter:openrouter/free",
+        "ovh:Meta-Llama-3_3-70B-Instruct",
+        "ai_host:*"
+      ]
+    },
+    "quality_first": {
+      "name": "Quality First",
+      "description": "Deepest analysis & synthesis quality, willing to wait longer.",
+      "capability": "text",
+      "requires_paid": false,
+      "steps": [
+        "gemini:gemini-4-hydrogen",
+        "gemini:gemini-3.8-flash",
+        "gemini:gemini-3.6-flash",
+        "nvidia:deepseek-ai/deepseek-r1",
+        "cerebras:llama-3.3-70b",
+        "groq:openai/gpt-oss-120b",
+        "gemini:gemini-3.5-flash-lite",
+        "openrouter:deepseek/deepseek-r1:free",
+        "ovh:Meta-Llama-3_3-70B-Instruct",
+        "ai_host:*"
+      ]
+    },
+    "online_only": {
+      "name": "Online Free Only",
+      "description": "Online free cloud providers only; never falls back to AI Host / LAN AI.",
+      "capability": "text",
+      "requires_paid": false,
+      "steps": [
+        "gemini:*",
+        "cerebras:*",
+        "groq:*",
+        "openrouter:*",
+        "nvidia:*",
+        "cohere:*",
+        "cloudflare:*",
+        "ovh:*"
+      ]
+    },
+    "paid_quality": {
+      "name": "Paid Quality (Guarded)",
+      "description": "Requires explicit per-session confirmation. Uses OpenRouter paid flagship models, then falls back to free quality chain.",
+      "capability": "text",
+      "requires_paid": true,
+      "steps": [
+        "openrouter_paid:*",
+        "gemini:gemini-4-hydrogen",
+        "gemini:gemini-3.8-flash",
+        "gemini:gemini-3.6-flash",
+        "nvidia:deepseek-ai/deepseek-r1",
+        "cerebras:llama-3.3-70b",
+        "groq:openai/gpt-oss-120b",
+        "gemini:gemini-3.5-flash-lite",
+        "openrouter:deepseek/deepseek-r1:free",
+        "ovh:Meta-Llama-3_3-70B-Instruct",
+        "ai_host:*"
+      ]
+    }
+  }
+}
