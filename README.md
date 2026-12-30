@@ -4,6 +4,8 @@ A local-first **YouTube & Česká televize (iVysílání / ČT24)** transcript e
 
 Works **completely standalone** out of the box using free-tier cloud API keys in `.env` (Gemini, Groq, Cerebras, OpenRouter `:free`, NVIDIA NIM, Cohere, Cloudflare, OVHcloud) and/or a local/LAN **Ollama** or **LM Studio** server—no external router repo or cloud backend required.
 
+⚠️ Local-only use: Always set SERVER_HOST=127.0.0.1 in .env and run this only on your local machine. Do not expose this server to a LAN or public network—strict localhost default binding, CORS restrictions, and endpoint authentication are planned for the next release.
+
 ---
 
 ## Key Features
